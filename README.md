@@ -19,4 +19,4 @@ add large token logo to `./logos/$chain/$contract-$symbol-large.png`
 
 Next, you can splice to get the token logo you need. 
 For example: https://raw.githubusercontent.com/metahubwallet/eos-tokens/master/logos/eos/tethertether-usdt.png, 
-and CDN url: https://cdn.jsdelivr.net/gh/metahubwallet/eos-tokens@master/logos/eos/tethertether-usdt.png
+and CDN url: https://cdn.jsdelivr.net/gh/metahubwallet/eos-tokens/logos/eos/tethertether-usdt.png
