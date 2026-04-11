@@ -14,7 +14,7 @@ Make a pull request with the following changes:
 }
 ```
 
-2. Add token logo to `./logos/$chain/$contract-$symbol.png`, 
+2. Add token logo to `./logos/$chain/$contract-$symbol.png`,  
 add large token logo to `./logos/$chain/$contract-$symbol-large.png`
 
 Next, you can splice to get the token logo you need. 
